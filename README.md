@@ -1,36 +1,37 @@
 # Hi, I'm Oscar Díaz 👋
 
-**Electronic Engineer | AI Architect | Software Developer**
+**Electronic Engineer · AI Architect · Software Developer**
 
-I design and build technology solutions that connect artificial 
-intelligence, software engineering, and real-world business needs.
+I build technology solutions at the intersection of artificial intelligence, software engineering and real-world business needs. My engineering background connects digital products with systems thinking, automation and practical problem-solving.
 
-## 🚀 What I Do
+## Professional focus
 
-- AI architecture and intelligent automation.
-- Full-stack web and mobile application development.
-- Business process automation and system integration.
-- Software quality assurance and DevOps workflows.
-- Biomedical engineering and medical technology management.
-- Embedded systems and industrial control.
+- **AI & Automation:** Intelligent workflows, AI-powered business solutions and system integration.
+- **Software Engineering:** Full-stack web and mobile applications, APIs and digital platforms.
+- **Quality & DevOps:** Functional testing, release validation and collaborative development workflows.
+- **Electronic & Biomedical Engineering:** Embedded systems, signal processing and medical technology management.
 
-## 🛠️ Tech Stack
+## Featured projects
+
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [ECG Signal Analysis & Arrhythmia Classification](https://github.com/Diaz0s/Proyecto-se-ales-medicas-2026-1) | Research prototype combining ECG processing, feature extraction and machine learning. | MATLAB, Random Forest, DSP |
+| [Lumaya — Travel Intelligence](https://github.com/Diaz0s/RISK-CO) | Collaborative travel technology concept for the Colombian Caribbean. | React, Vite, Firebase |
+
+## Technology stack
 
 | Area | Technologies |
-|---|---|
-| Programming | Python, TypeScript, JavaScript, C/C++ |
-| Frontend & Mobile | React, React Native, Expo |
-| Backend & Databases | Node.js, Supabase, Firebase, REST APIs |
-| DevOps | Git, GitHub, CI/CD |
-| Engineering | MATLAB, Simulink, Arduino, ESP32 |
+| --- | --- |
+| Programming | Python · TypeScript · JavaScript · C/C++ |
+| Web & Mobile | React · React Native · Expo |
+| Backend & Data | Node.js · REST APIs · Supabase · Firebase |
+| Development & Delivery | Git · GitHub · CI/CD workflows |
+| Engineering | MATLAB · Simulink · Arduino · ESP32 |
 
-## 🎯 Current Focus
+## Current focus
 
-Building AI-powered solutions, intelligent automation systems, 
-and digital products that solve real-world challenges across 
-education, healthcare, and business.
+Building practical AI solutions, intelligent automation workflows and digital platforms that address challenges in education, healthcare and business.
 
-## 📫 Let's Connect
+## Let's connect
 
-- [LinkedIn](https://www.linkedin.com/in/oscar-d%C3%ADaz-83134439b/)
-- [Email](mailto:oscardiaz712015@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/oscar-d%C3%ADaz-83134439b/) · [Email](mailto:oscardiaz712015@gmail.com)
