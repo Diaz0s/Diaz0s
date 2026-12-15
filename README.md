@@ -15,6 +15,7 @@ I build technology solutions at the intersection of artificial intelligence, sof
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
+| [Kidllet — School Cafeteria Technology](https://github.com/Diaz0s/kidllet-showcase) | Digital platform connecting families, schools and cafeterias for snack planning, student balances and purchase management. | React Native, Expo, PWA, Supabase |
 | [ECG Signal Analysis & Arrhythmia Classification](https://github.com/Diaz0s/Proyecto-se-ales-medicas-2026-1) | Research prototype combining ECG processing, feature extraction and machine learning. | MATLAB, Random Forest, DSP |
 | [Lumaya — Travel Intelligence](https://github.com/Diaz0s/RISK-CO) | Collaborative travel technology concept for the Colombian Caribbean. | React, Vite, Firebase |
 
