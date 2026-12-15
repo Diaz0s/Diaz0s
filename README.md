@@ -1,25 +1,36 @@
-## Hi there 👋
-I am an Electronic Engineering student at the University of Magdalena, passionate about technology, programming, and innovation. I am especially interested in software development, embedded systems, and telecommunications, aiming to create solutions that have a real-world impact.
+# Hi, I'm Oscar Díaz 👋
 
-Currently, I am strengthening my skills to become a fullstack developer, exploring modern technologies in both frontend and backend. I also have experience working on projects with Arduino, PID controllers, and simulations using tools like Simulink.
+**Electronic Engineer | AI Architect | Software Developer**
 
-🚀 I enjoy learning about:
+I design and build technology solutions that connect artificial 
+intelligence, software engineering, and real-world business needs.
 
-Fullstack web development
-Artificial Intelligence
-Embedded systems
-Networking and telecommunications
+## 🚀 What I Do
 
-💡 I am always looking for opportunities to grow professionally, collaborate on projects, and contribute to innovative technological solutions.
+- AI architecture and intelligent automation.
+- Full-stack web and mobile application development.
+- Business process automation and system integration.
+- Software quality assurance and DevOps workflows.
+- Biomedical engineering and medical technology management.
+- Embedded systems and industrial control.
 
-🛠️ Technologies & Tools
-Languages: C, C++, JavaScript (learning)
-Tools: Arduino, MATLAB, Simulink, Git & GitHub
-Other: Electronics, automatic control, networking
-🎯 Goal
+## 🛠️ Tech Stack
 
-To become a professional in the technology/software field (Fullstack, QA, or DevOps) and contribute to the development of high-impact digital solutions.
+| Area | Technologies |
+|---|---|
+| Programming | Python, TypeScript, JavaScript, C/C++ |
+| Frontend & Mobile | React, React Native, Expo |
+| Backend & Databases | Node.js, Supabase, Firebase, REST APIs |
+| DevOps | Git, GitHub, CI/CD |
+| Engineering | MATLAB, Simulink, Arduino, ESP32 |
 
-📫 Contact
-📧 Email: oscardiaz712015@gmail.com
-💼 LinkedIn: www.linkedin.com/in/oscar-díaz-83134439b
+## 🎯 Current Focus
+
+Building AI-powered solutions, intelligent automation systems, 
+and digital products that solve real-world challenges across 
+education, healthcare, and business.
+
+## 📫 Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/oscar-d%C3%ADaz-83134439b/)
+- [Email](mailto:oscardiaz712015@gmail.com)
